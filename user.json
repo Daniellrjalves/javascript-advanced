@@ -1,0 +1,28 @@
+{
+    "nome": "Daniel",
+    "idade": 34,
+    "filhos": null,
+    "hobbies": ["Codar", "Fórmula 1", "Estudar", "Filmes", "Pescar"],
+    "casado": false,
+    "empresas": {
+        "devclu": {
+            "fundada": 2001,
+            "colaboradores": 40
+        },
+
+        "monster_app": {
+            "fundada": 2023,
+            "colaboradores": 4
+        },
+
+        "atlas": {
+            "fundada": 2023,
+            "colaboradores": 5
+        },
+
+        "agenda_sua": {
+            "fundada": 2023,
+            "colaboradores": 4
+        }
+    }
+}
